@@ -1,8 +1,3 @@
-## Hi there 👋
-
-<!--
-**mohammadowais-lgtm/mohammadowais-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 # Hi, I'm Mohammad Owais 👋
 
 First-year CS & AI student at **Scaler School of Technology** (Class of 2030), Bengaluru, pursuing a dual degree with **IIT Madras (BS in Data Science)**.
